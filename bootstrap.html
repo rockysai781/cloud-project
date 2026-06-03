@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Components - CloudDrive UI Kit</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background: #f3f6fc;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .component-card {
+            transition: transform 0.2s;
+            border-radius: 1rem;
+        }
+        .component-card:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="index.php">
+            <i class="bi bi-cloud-fill"></i> CloudDrive
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.php">
+                        <i class="bi bi-files"></i> My Drive
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="bootstrap.html">
+                        <i class="bi bi-bootstrap"></i> Components
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <!-- Header -->
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-primary">
+            <i class="bi bi-bootstrap-fill"></i> Bootstrap 5 Components
+        </h1>
+        <p class="lead">Beautiful, responsive UI components used in CloudDrive</p>
+    </div>
+
+    <!-- Row 1: Cards & Buttons -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="card component-card shadow-sm h-100">
+                <div class="card-header bg-white fw-bold">
+                    <i class="bi bi-grid"></i> Card Components
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="card border-primary mb-2">
+                                <div class="card-body p-2 text-center">
+                                    <i class="bi bi-file-earmark-text fs-4"></i>
+                                    <small class="d-block">Document</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card border-success mb-2">
+                                <div class="card-body p-2 text-center">
+                                    <i class="bi bi-file-image fs-4"></i>
+                                    <small class="d-block">Image</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card component-card shadow-sm h-100">
+                <div class="card-header bg-white fw-bold">
+                    <i class="bi bi-hand-index-thumb"></i> Button Styles
+                </div>
+                <div class="card-body">
+                    <div class="d-flex flex-wrap gap-2">
+                        <button class="btn btn-primary rounded-pill">Primary</button>
+                        <button class="btn btn-outline-primary rounded-pill">Outline</button>
+                        <button class="btn btn-success rounded-pill">Success</button>
+                        <button class="btn btn-danger rounded-pill">Danger</button>
+                        <button class="btn btn-outline-secondary rounded-pill">Secondary</button>
+                    </div>
+                    <hr>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-sm btn-primary"><i class="bi bi-download"></i> Download</button>
+                        <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i> Delete</button>
+                        <button class="btn btn-sm btn-outline-info"><i class="bi bi-info-circle"></i> Info</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Row 2: Alerts & Badges -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="card component-card shadow-sm h-100">
+                <div class="card-header bg-white fw-bold">
+                    <i class="bi bi-bell"></i> Alert Messages
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-success alert-dismissible fade show">
+                        <i class="bi bi-check-circle-fill"></i> Upload successful!
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                    <div class="alert alert-danger">
+                        <i class="bi bi-exclamation-triangle-fill"></i> Delete failed - permission denied
+                    </div>
+                    <div class="alert alert-info">
+                        <i class="bi bi-info-circle-fill"></i> 10MB maximum file size
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card component-card shadow-sm h-100">
+                <div class="card-header bg-white fw-bold">
+                    <i class="bi bi-tags"></i> Badges & Progress
+                </div>
+                <div class="card-body">
+                    <div class="mb-3">
+                        <span class="badge bg-primary rounded-pill me-2">Storage</span>
+                        <span class="badge bg-success rounded-pill me-2">2.4 MB used</span>
+                        <span class="badge bg-warning text-dark rounded-pill">Free: 7.6 MB</span>
+                    </div>
+                    <div class="progress" style="height: 10px;">
+                        <div class="progress-bar bg-primary" style="width: 24%"></div>
+                    </div>
+                    <div class="mt-3">
+                        <i class="bi bi-hdd-stack fs-3 text-secondary"></i>
+                        <span class="badge bg-secondary">PHP 8+</span>
+                        <span class="badge bg-info">Bootstrap 5.3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Row 3: Icons Gallery -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-12">
+            <div class="card component-card shadow-sm">
+                <div class="card-header bg-white fw-bold">
+                    <i class="bi bi-emoji-smile"></i> Bootstrap Icons Gallery
+                </div>
+                <div class="card-body">
+                    <div class="row text-center">
+                        <div class="col-3 col-md-2 mb-3">
+                            <i class="bi bi-cloud-arrow-up fs-2 text-primary"></i>
+                            <small class="d-block">cloud-upload</small>
+                        </div>
+                        <div class="col-3 col-md-2 mb-3">
+                            <i class="bi bi-file-earmark fs-2 text-secondary"></i>
+                            <small class="d-block">file</small>
+                        </div>
+                        <div class="col-3 col-md-2 mb-3">
+                            <i class="bi bi-folder fs-2 text-warning"></i>
+                            <small class="d-block">folder</small>
+                        </div>
+                        <div class="col-3 col-md-2 mb-3">
+                            <i class="bi bi-trash fs-2 text-danger"></i>
+                            <small class="d-block">delete</small>
+                        </div>
+                        <div class="col-3 col-md-2 mb-3">
+                            <i class="bi bi-download fs-2 text-success"></i>
+                            <small class="d-block">download</small>
+                        </div>
+                        <div class="col-3 col-md-2 mb-3">
+                            <i class="bi bi-shield-check fs-2 text-info"></i>
+                            <small class="d-block">secure</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="text-center mt-4">
+        <a href="index.php" class="btn btn-primary btn-lg rounded-pill px-5">
+            <i class="bi bi-cloud-arrow-up"></i> Back to Cloud Storage
+        </a>
+        <p class="text-muted mt-3">
+            <i class="bi bi-bootstrap"></i> Fully responsive with Bootstrap 5 | 
+            <i class="bi bi-filetype-css"></i> Custom CSS | 
+            <i class="bi bi-filetype-php"></i> PHP Backend
+        </p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
